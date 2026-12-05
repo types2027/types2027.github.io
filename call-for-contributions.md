@@ -67,7 +67,7 @@ papers, reviewed to the standards of a journal publication.
 ### What to submit
 
 A contribution to TYPES 2027 is an **extended abstract of at most two pages**,
-including references. The abstract should make clear what the contribution is,
+excluding references. The abstract should make clear what the contribution is,
 why it is of interest to the TYPES community, and what the author intends to
 present in the talk.
 
