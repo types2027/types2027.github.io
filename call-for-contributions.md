@@ -34,7 +34,7 @@ whether or not they contribute a talk.
 ## Contributed talks
 
 Presentations are selected on the basis of an extended abstract of **at most two
-pages**, references included. Submitted abstracts are reviewed by the programme
+pages**, references excluded. Submitted abstracts are reviewed by the programme
 committee for relevance and quality; work in progress, work already presented
 elsewhere and overviews of larger projects are all in scope, as long as they are
 of interest to the TYPES community.
