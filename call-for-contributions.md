@@ -23,6 +23,7 @@ reasoning and computer programming. Topics include, but are not limited to:
 - meta-theoretic studies of type systems;
 - proof assistants and proof technology;
 - automation in computer-assisted reasoning;
+- AI and ML for proof assistants and automated reasoning;
 - links between type theory and functional programming;
 - formalising mathematics using type theory;
 - homotopy type theory and univalent foundations.
